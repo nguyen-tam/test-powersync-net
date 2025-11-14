@@ -1,0 +1,60 @@
+CLAUDE.md
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vssscc
+*.buildscc
+*.log
+*.bak
+*.resharper
+*.dotSettings
+*.pidb
+*.ncb
+*.sbr
+*.pch
+*.idb
+*.opt
+*.aps
+*.manifest
+*.vsp
+*.pdb
+*.obj
+*.tlog
+*.lastbuildstate
+*.ipch
+
+# Build artifacts
+bin/
+obj/
+AppPackages/
+BundleArtifacts/
+artifacts/
+GeneratedFiles/
+
+# UWP-specific files
+*.pri
+*.appx
+*.appxbundle
+*.appxupload
+*.appxsym
+*.cer
+*.pfx
+Package.StoreAssociation.xml
+PublishProfiles/
+
+# Project-specific files
+# If you have specific files or folders that are unique to your project
+# and should not be committed, add them here.
+# For example:
+# MyLocalSettings.xml
+
+# macOS specific files
+.DS_Store
+
+# Windows specific files
+Thumbs.db
+desktop.ini
+.claude/settings.local.json
